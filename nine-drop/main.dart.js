@@ -67292,6 +67292,8 @@ m.B(0,p)
 n=A.T(m,A.o(m).c)
 o.di("StringList","lessons",n)}$.aI.V().di("Bool","tut",!0)
 j.dy=-1
+j.id=!1
+j.go=0
 l=j.fy
 j.fx=j.fy=null
 j.fr=$.OZ()
@@ -67611,22 +67613,24 @@ A.a7S.prototype={
 $0(){return this.a.ys(this.b,this.c)},
 $S:0}
 A.a7T.prototype={
-$0(){var s,r,q,p,o,n=this.a,m=this.b===B.as
-if(m){s=this.c
-r=A.aY(81,0,!1,t.S)
-q=A.c([null,null,null],t.qg)
-p=new A.Lf()
-p.F5(s*7919+13)
-o=A.TM(B.as,s,r,q,B.ei,p)
-o.a1_(B.a7[s].d)
-o.n6()
-o.ay=B.be
-o.ch=new A.ER(B.be)
-s=o}else s=A.aj4()
-n.d=s
-n.e.A0()
-n.ax=n.as=n.at=null;++n.ch
-n.ay=m?"Goal: "+B.a7[n.d.b].glt()+" within "+B.a7[n.d.b].c+" pieces.":"Drag a piece onto the board. Fill a row, column or box to clear it."},
+$0(){var s,r,q,p,o,n,m=this.a
+m.id=!1
+s=this.b===B.as
+if(s){r=this.c
+q=A.aY(81,0,!1,t.S)
+p=A.c([null,null,null],t.qg)
+o=new A.Lf()
+o.F5(r*7919+13)
+n=A.TM(B.as,r,q,p,B.ei,o)
+n.a1_(B.a7[r].d)
+n.n6()
+n.ay=B.be
+n.ch=new A.ER(B.be)
+r=n}else r=A.aj4()
+m.d=r
+m.e.A0()
+m.ax=m.as=m.at=null;++m.ch
+m.ay=s?"Goal: "+B.a7[m.d.b].glt()+" within "+B.a7[m.d.b].c+" pieces.":"Drag a piece onto the board. Fill a row, column or box to clear it."},
 $S:0}
 A.a7U.prototype={
 $1(a){var s=this.a,r=s.e,q=s.d
