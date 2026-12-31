@@ -19,14 +19,14 @@
 <body>
 <canvas id="game" tabindex="-1"></canvas>
 <div id="loading">BOOM DECK<div id="bar"><div id="fill"></div></div><div id="message"></div></div>
-<script src="Build/BoomWeb.loader.js"></script>
+<script src="Build/BoomWeb.loader.js?v=2"></script>
 <script>
   const loading = document.getElementById("loading");
   const message = document.getElementById("message");
   createUnityInstance(document.getElementById("game"), {
-    dataUrl: "Build/BoomWeb.data.unityweb",
-    frameworkUrl: "Build/BoomWeb.framework.js.unityweb",
-    codeUrl: "Build/BoomWeb.wasm.unityweb",
+    dataUrl: "Build/BoomWeb.data.unityweb?v=2",
+    frameworkUrl: "Build/BoomWeb.framework.js.unityweb?v=2",
+    codeUrl: "Build/BoomWeb.wasm.unityweb?v=2",
     streamingAssetsUrl: "StreamingAssets",
     companyName: "NinjaTheEngineer",
     productName: "Boom Deck",
