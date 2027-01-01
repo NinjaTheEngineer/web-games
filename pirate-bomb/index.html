@@ -6,8 +6,8 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#323443">
 <title>Pirate Bomb</title>
-<link rel="icon" href="icon.png?v=4">
-<link rel="apple-touch-icon" href="icon.png?v=4">
+<link rel="icon" href="icon.png?v=5">
+<link rel="apple-touch-icon" href="icon.png?v=5">
 <style>
   html, body { margin: 0; height: 100%; overflow: hidden; background: #323443; overscroll-behavior: none; }
   #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; outline: none; touch-action: none; -webkit-user-select: none; user-select: none; }
@@ -23,18 +23,18 @@
 <canvas id="game" tabindex="-1"></canvas>
 <div id="loading">PIRATE BOMB<div id="bar"><div id="fill"></div></div><div id="message"></div></div>
 <div id="turn">Turn your phone sideways to play</div>
-<script src="Build/Web.loader.js?v=4"></script>
+<script src="Build/Web.loader.js?v=5"></script>
 <script>
   const loading = document.getElementById("loading");
   const message = document.getElementById("message");
   createUnityInstance(document.getElementById("game"), {
-    dataUrl: "Build/Web.data.unityweb?v=4",
-    frameworkUrl: "Build/Web.framework.js.unityweb?v=4",
-    codeUrl: "Build/Web.wasm.unityweb?v=4",
+    dataUrl: "Build/Web.data.unityweb?v=5",
+    frameworkUrl: "Build/Web.framework.js.unityweb?v=5",
+    codeUrl: "Build/Web.wasm.unityweb?v=5",
     streamingAssetsUrl: "StreamingAssets",
     companyName: "NinjaTheEngineer",
     productName: "Pirate Bomb",
-    productVersion: "1.0",
+    productVersion: "5",
     devicePixelRatio: Math.min(window.devicePixelRatio || 1, 2), // Sharp enough, and faster on phones
   }, progress => { document.getElementById("fill").style.width = progress * 100 + "%"; })
     .then(() => { loading.style.opacity = 0; setTimeout(() => loading.remove(), 300); })
